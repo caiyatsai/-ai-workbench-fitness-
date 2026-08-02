@@ -1,0 +1,19 @@
+{
+  "total_exercises": 1324,
+  "selected": 43,
+  "by_type": {
+    "strength": 30,
+    "stretch": 9,
+    "cardio": 4
+  },
+  "by_body_part": {
+    "chest": 6,
+    "back": 7,
+    "upper legs": 9,
+    "lower legs": 3,
+    "shoulders": 5,
+    "upper arms": 5,
+    "waist": 5,
+    "cardio": 3
+  }
+}

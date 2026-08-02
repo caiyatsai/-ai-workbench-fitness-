@@ -1,0 +1,118 @@
+{
+  "version": "1.0",
+  "plans": [
+    {
+      "id": "upper-a",
+      "name": "上肢日 A：胸 + 背",
+      "description": "固定器械为主的胸背训练，适合小白建立基础发力感。",
+      "focus": ["chest", "back"],
+      "difficulty": "beginner",
+      "estimatedMinutes": 50,
+      "warmUp": [
+        {"exerciseId": "2331", "durationSec": 180, "note": "低强度热身，心率微微上升即可"},
+        {"exerciseId": "1716", "durationSec": 60, "note": "胸大肌拉伸，每侧 30 秒"}
+      ],
+      "exercises": [
+        {"exerciseId": "0577", "sets": 3, "reps": 12, "note": "控制下放，不要弹胸"},
+        {"exerciseId": "0017", "sets": 3, "reps": 10, "note": "-assisted 重量调到能标准完成 10 次"},
+        {"exerciseId": "1299", "sets": 3, "reps": 12, "note": "上胸发力，肘部略收"},
+        {"exerciseId": "0571", "sets": 3, "reps": 12, "note": "肩胛骨下沉后拉，避免耸肩"}
+      ],
+      "coolDown": [
+        {"exerciseId": "1716", "durationSec": 60, "note": "静态拉伸 30-45 秒"},
+        {"exerciseId": "1339", "durationSec": 60, "note": "背部拉伸，感受背阔肌拉长"}
+      ]
+    },
+    {
+      "id": "lower-a",
+      "name": "下肢日 A：臀腿基础",
+      "description": "以固定器械为主的臀腿训练，建立下肢发力模式。",
+      "focus": ["upper legs", "lower legs"],
+      "difficulty": "beginner",
+      "estimatedMinutes": 50,
+      "warmUp": [
+        {"exerciseId": "0798", "durationSec": 180, "note": "低阻力骑车 3 分钟"},
+        {"exerciseId": "1341", "durationSec": 60, "note": "下背部放松拉伸"}
+      ],
+      "exercises": [
+        {"exerciseId": "2287", "sets": 3, "reps": 12, "note": "脚踩实，膝盖对准脚尖"},
+        {"exerciseId": "0578", "sets": 3, "reps": 10, "note": "腰背挺直，感受腘绳肌和臀肌"},
+        {"exerciseId": "0585", "sets": 3, "reps": 12, "note": "股四头肌发力，顶端不要锁死膝盖"},
+        {"exerciseId": "0582", "sets": 3, "reps": 12, "note": "控制回放，感受大腿后侧"},
+        {"exerciseId": "2289", "sets": 3, "reps": 15, "note": "小腿发力，顶端停顿 1 秒"}
+      ],
+      "coolDown": [
+        {"exerciseId": "1709", "durationSec": 60, "note": "臀肌拉伸"},
+        {"exerciseId": "1708", "durationSec": 60, "note": "小腿拉伸"}
+      ]
+    },
+    {
+      "id": "upper-b",
+      "name": "上肢日 B：肩 + 手臂",
+      "description": "肩部和手臂的固定器械训练，动作幅度小、风险低。",
+      "focus": ["shoulders", "upper arms"],
+      "difficulty": "beginner",
+      "estimatedMinutes": 45,
+      "warmUp": [
+        {"exerciseId": "3666", "durationSec": 180, "note": "坡度走 3 分钟"},
+        {"exerciseId": "0669", "durationSec": 60, "note": "肩后束拉伸"}
+      ],
+      "exercises": [
+        {"exerciseId": "0587", "sets": 3, "reps": 10, "note": "核心收紧，避免过度后仰"},
+        {"exerciseId": "0584", "sets": 3, "reps": 12, "note": "肘部微屈，控制下放"},
+        {"exerciseId": "0575", "sets": 3, "reps": 12, "note": "大臂贴紧身体，不要借力摇晃"},
+        {"exerciseId": "0019", "sets": 3, "reps": 10, "note": "三头发力，手肘贴近身体"}
+      ],
+      "coolDown": [
+        {"exerciseId": "1745", "durationSec": 60, "note": "三头肌拉伸"},
+        {"exerciseId": "0669", "durationSec": 60, "note": "肩后束拉伸"}
+      ]
+    },
+    {
+      "id": "lower-b",
+      "name": "下肢日 B：臀腿 + 核心",
+      "description": "侧重臀部和核心的下肢训练。",
+      "focus": ["upper legs", "waist"],
+      "difficulty": "beginner",
+      "estimatedMinutes": 45,
+      "warmUp": [
+        {"exerciseId": "2331", "durationSec": 180, "note": "椭圆机低强度 3 分钟"},
+        {"exerciseId": "1341", "durationSec": 60, "note": "下背部拉伸"}
+      ],
+      "exercises": [
+        {"exerciseId": "2286", "sets": 3, "reps": 12, "note": "臀部发力，顶端挤压 1 秒"},
+        {"exerciseId": "0016", "sets": 3, "reps": 12, "note": "腘绳肌拉伸感，不要弹震"},
+        {"exerciseId": "0011", "sets": 3, "reps": 12, "note": "核心收紧，骨盆后倾发力"},
+        {"exerciseId": "2289", "sets": 3, "reps": 15, "note": "小腿训练"}
+      ],
+      "coolDown": [
+        {"exerciseId": "1710", "durationSec": 60, "note": "臀肌深层拉伸"},
+        {"exerciseId": "1714", "durationSec": 60, "note": "股四头肌拉伸"},
+        {"exerciseId": "1708", "durationSec": 60, "note": "小腿拉伸"}
+      ]
+    },
+    {
+      "id": "rest",
+      "name": "休息日 / 主动恢复",
+      "description": "低强度有氧 + 全身拉伸，帮助恢复。",
+      "focus": ["stretch", "cardio"],
+      "difficulty": "beginner",
+      "estimatedMinutes": 30,
+      "warmUp": [
+        {"exerciseId": "3666", "durationSec": 300, "note": "坡度走 5 分钟"}
+      ],
+      "exercises": [],
+      "coolDown": [
+        {"exerciseId": "1716", "durationSec": 60, "note": "胸部拉伸"},
+        {"exerciseId": "1339", "durationSec": 60, "note": "背部拉伸"},
+        {"exerciseId": "1709", "durationSec": 60, "note": "臀部拉伸"},
+        {"exerciseId": "1745", "durationSec": 60, "note": "三头肌拉伸"},
+        {"exerciseId": "1714", "durationSec": 60, "note": "股四头肌拉伸"}
+      ]
+    }
+  ],
+  "schedule": {
+    "default": ["upper-a", "lower-a", "rest", "upper-b", "lower-b", "rest", "rest"],
+    "notes": "周一/周二/周四/周五训练，周三/周六/周日休息。可灵活调整。"
+  }
+}
